@@ -1,0 +1,4 @@
+event_id,user_id,bin_id,timestamp,class_label,confidence,contamination_score,points
+e001,u01,bin_01,1723881600,recyclable,0.93,0.10,10
+e002,u02,bin_02,1723885200,organic,0.88,0.20,6
+e003,u01,bin_01,1723888800,ewaste,0.81,0.15,6
